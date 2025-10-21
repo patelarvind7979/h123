@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    #container{
+            width: 30%;
+            background-color: rgb(65, 196, 252);
+            padding: 3%;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin: auto;
+    }
+       input{
+        border: none;
+             border-radius: 5px;
+             background-color: rgb(222, 221, 221);
+             outline: none;
+       }
+       #forgot{
+           display: flex;
+           justify-content: space-between;
+       }
+       .inp{
+            width: 99%;
+            padding: 5px;
+       }
+       .btn{  
+            width: 99%;
+            padding: 5px;
+            background-color: rgb(39, 118, 227);
+       }
+   </style>
+</head>
+<body>
+    
+    <div id="container">
+    <h2 style="color: blue; text-align: center;">Login</h2>
+
+
+    <label>Email</label>
+    <input type="email" placeholder="you@example.com" class="inp">
+        
+    <label>Password</label>
+    <input type="password" class="inp">
+
+    <div id="forgot">
+      <div>
+        <input type="checkbox"><span>Remember me</span>
+      </div>
+      <a href="">Forgot password</a>
+    </div>
+     <input type="submit" value="Log In" class="btn">
+    </div>
+</body>
+</html>
